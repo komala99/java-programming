@@ -14,7 +14,8 @@ public class Program {
         //6.output
 
 
-        //programming is a processes of writing ,testing,maintain,developing the instructions to perform a specific task
+        //programming is a processes of writing ,testing,maintain,
+        // developing the instructions to perform a specific task
         //area of rectangle
         //human thinking
         //length=2
@@ -25,7 +26,7 @@ public class Program {
         int length=3;
         int width=5;
         int area=length*width;
-        System.out.println(length*width);
+        System.out.println(area);
 
         //we need programming languages.
         //Because, computers works with machine level-instructions.

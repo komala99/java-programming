@@ -1,4 +1,4 @@
-package PHASE0;
+package PHASE0.Module0.Topic1;
 
 public class Discount {
     public static void main(String[] args){

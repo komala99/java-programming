@@ -1,4 +1,4 @@
-package PHASE0;
+package PHASE0.Module0.Topic1;
 
 public class ShoppingApplication {
     public static void main(String[] args){

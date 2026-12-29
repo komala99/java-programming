@@ -1,4 +1,4 @@
-package PHASE0.MODULE0.HowComputerUnderstandPrograms;
+package PHASE0.MODULE0.Programs;
 
 public class Main3 {
     public static void main(String[] args){
